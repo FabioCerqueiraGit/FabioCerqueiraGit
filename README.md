@@ -1,6 +1,10 @@
 # Fábio Silva Cerqueira
 
-Sou **gerente de tecnologia**, com atuação desde 2007 e uma trajetória que combina **Gestão de Tecnologia, Gestão de Projetos, Gestão Estratégica de Negócios e Administração de Empresas**. Sou graduado em Análise e Desenvolvimento de Sistemas, com pós-graduações em Gestão de TI e Gestão de Projetos Ágeis, MBA em Gestão Estratégica de Negócios e mestrado em Administração em andamento na UNIFACS. Lidero times para transformar processos de ponta a ponta e usar IA, dados e integração de sistemas como vantagem competitiva para o **backoffice e o comercial**.
+## Faço o investimento em tecnologia render mais para o negócio.
+
+**Liderança estratégica em tecnologia e negócios para entregar mais com equipes enxutas, dados e IA aplicada.**
+
+Sou **gestor de nível estratégico, especialista em tecnologia e gestão de negócios**. Desde 2007, construo uma trajetória que combina **Gestão de Tecnologia, Gestão de Projetos, Gestão Estratégica de Negócios e Administração de Empresas**. Lidero times para transformar operações de ponta a ponta, do backoffice ao comercial, priorizando onde o esforço traz mais retorno para a empresa. Sou graduado em Análise e Desenvolvimento de Sistemas, com pós-graduações em Gestão de TI e Gestão de Projetos Ágeis, MBA em Gestão Estratégica de Negócios e mestrado em Administração em andamento na UNIFACS.
 
 [LinkedIn](https://www.linkedin.com/in/fabiocerqueira-cto/) · [Site profissional](https://www.fabiocerqueira.com.br) · [Currículo Lattes](https://lattes.cnpq.br/5820979416959596) · Salvador, BA
 
