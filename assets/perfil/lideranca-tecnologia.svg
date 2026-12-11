@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" role="img" aria-labelledby="title desc">
+<title id="title">Liderança de tecnologia, da estratégia ao resultado</title><desc id="desc">Quatro pontos conectam estratégia, pessoas, engenharia e operação. O destino é valor para comercial e backoffice.</desc>
+<defs><linearGradient id="base" x2="1" y2="1"><stop stop-color="#081423"/><stop offset="1" stop-color="#16324B"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#5293A7" opacity=".27"/></pattern></defs>
+<rect x="0" y="0" width="920" height="300" rx="24" fill="url(#base)" stroke="none"/><rect x="0" y="0" width="920" height="300" rx="24" fill="url(#dots)" stroke="none"/>
+<g font-family="system-ui, Segoe UI, Arial, sans-serif"><text x="38" y="51" font-size="16" fill="#73E8D0" font-weight="700">FÁBIO CERQUEIRA / GESTÃO DE TECNOLOGIA</text>
+<text x="38" y="110" font-size="49" fill="#F2F8FF" font-weight="760">Da estratégia</text>
+<text x="38" y="169" font-size="49" fill="#73E8D0" font-weight="760">ao resultado</text>
+<text x="40" y="220" font-size="26" fill="#C4D9E9" font-weight="500">IA, dados e engenharia para</text>
+<text x="40" y="253" font-size="26" fill="#C4D9E9" font-weight="500">comercial e backoffice.</text>
+<rect x="571" y="33" width="310" height="233" rx="16" fill="#10243A" stroke="#335975"/>
+<path d="M606 67L606 231" fill="none" stroke="#64E5CA" stroke-width="2"/>
+<circle cx="606" cy="72" r="7" fill="#83BFFF"/><text x="630" y="80" font-size="24" fill="#E8F3FF" font-weight="630">Estratégia</text><circle cx="606" cy="124" r="7" fill="#83BFFF"/><text x="630" y="132" font-size="24" fill="#E8F3FF" font-weight="630">Pessoas</text><circle cx="606" cy="176" r="7" fill="#83BFFF"/><text x="630" y="184" font-size="24" fill="#E8F3FF" font-weight="630">Engenharia</text><circle cx="606" cy="228" r="7" fill="#64E5CA"/><text x="630" y="236" font-size="24" fill="#E8F3FF" font-weight="630">Operação</text></g></svg>

@@ -1,175 +1,74 @@
 # Fábio Silva Cerqueira
 
-**Gerente de Tecnologia, Líder Técnico · Desenvolvimento .NET, Integrações e Sistemas Corporativos**
+Sou **gerente de tecnologia**, com atuação desde 2007 e uma trajetória que combina **Gestão de Tecnologia, Gestão de Projetos, Gestão Estratégica de Negócios e Administração de Empresas**. Sou graduado em Análise e Desenvolvimento de Sistemas, com pós-graduações em Gestão de TI e Gestão de Projetos Ágeis, MBA em Gestão Estratégica de Negócios e mestrado em Administração em andamento na UNIFACS. Lidero times para transformar processos de ponta a ponta e usar IA, dados e integração de sistemas como vantagem competitiva para o **backoffice e o comercial**.
 
-`C#` · `ASP.NET Core / MVC` · `APIs e Web Services` · `SQL Server` · `Liderança Técnica de Equipes`
+[LinkedIn](https://www.linkedin.com/in/fabiocerqueira-cto/) · [Site profissional](https://www.fabiocerqueira.com.br) · [Currículo Lattes](https://lattes.cnpq.br/5820979416959596) · Salvador, BA
 
-Salvador–BA, Brasil · Graduado em Análise e Desenvolvimento de Sistemas · Mestrando em Administração (UNIFACS)
+![Liderança de tecnologia, da estratégia ao resultado. Estratégia, pessoas, engenharia e operação conectadas para comercial e backoffice.](assets/perfil/lideranca-tecnologia.svg)
 
----
+## Da integração de sistemas à liderança de tecnologia
 
-## Sobre
+Comecei resolvendo problemas de sistemas corporativos. Em um ERP para concessionárias, integrar dados com uma montadora envolvia entender como as duas operações trabalhavam e cuidar da entrega até a homologação. Quando assumi a gerência de TI e planejamento no **Grupo Roma**, a pergunta ganhou outra escala: como modernizar a tecnologia de dezenas de lojas sem perder a continuidade da operação? Hoje, na **Preveja.me**, aplico essa experiência a um desafio das pequenas empresas: usar seus próprios dados para decidir e operar com menos etapas, inclusive por voz.
 
-**19 anos de experiência em tecnologia**, atuando desde 2007 — construídos em torno de **sistemas corporativos, integrações e liderança de equipes de desenvolvimento**.
+![Trajetória: Dealernet, sistemas e integrações; Grupo Roma, gestão de TI e planejamento; Preveja.me, produto e IA aplicada.](assets/perfil/trajetoria.svg)
 
-A maior parte dessa trajetória foi na **Dealernet**, no ERP/DMS Workflow — plataforma que atende concessionárias de veículos em todo o Brasil. Entrei como Analista de Desenvolvimento e saí como Líder de Projetos de Integração, acompanhando a evolução completa do produto:
+### Três casos que mostram como trabalho
 
-- manutenção do **sistema legado Windows** em `C++`, `Visual Basic 6` e `ASP com DLL`
-- migração para a **versão web** em `C#` / `ASP.NET MVC`
-- adoção do **`.NET Core`**
-- sempre sobre **`SQL Server`**
+| Contexto | Minha atuação | Escala ou entrega |
+| :--- | :--- | :--- |
+| **Grupo Roma · Tecnologia a serviço da operação** | Liderei TI e planejamento, aproximando o time de tecnologia das áreas de negócio. Trabalhei com sistemas corporativos, sustentação, migração de legado para a nuvem e indicadores para a gestão. | Operação com **40 lojas, 9 marcas e mais de 1.000 colaboradores**. Liderança de **25 profissionais** em TI e planejamento. |
+| **Dealernet · Integração em uma cadeia comercial** | Evoluí de analista de desenvolvimento a líder de projetos de integração. Conduzi arquitetura, desenvolvimento, testes, homologação e entrada em operação, acompanhando a transição do ERP Windows para web. | **10 projetos de integração** entre o ERP/DMS e sistemas de montadoras, incluindo Volkswagen, Nissan, Renault e FCA/Stellantis. |
+| **Preveja.me · IA aplicada à rotina das pequenas empresas** | Como cofundador, conecto produto, engenharia e gestão. A Previ usa voz e linguagem natural para facilitar consultas e operações do ERP. A IA interpreta a solicitação; as regras de negócio e permissões continuam no sistema. | Um ERP SaaS que conecta **vendas, estoque e financeiro**. A solução conquistou o **1º lugar no Demoday do 3º ciclo do Programa Flow**, em 2026. |
 
-Nesse período entreguei **10 projetos de integração via APIs e web services** entre o ERP e os sistemas corporativos de montadoras — Volkswagen, Volkswagen Financial Services, FCA/Stellantis, Nissan e Renault —, conduzindo equipes técnicas em todo o ciclo: arquitetura, desenvolvimento, testes, homologação, go-live, manutenção evolutiva e sustentação.
+![Escala de atuação: 40 lojas no Grupo Roma, 25 profissionais em TI e planejamento e 10 projetos de integração entregues na Dealernet.](assets/perfil/escala.svg)
 
-Gestão em **metodologia ágil com Jira**. Versionamento e CI/CD começaram em **Team Foundation Server** e migraram para **GitHub** com a adoção de **Docker**.
+## Como conduzo uma transformação de ponta a ponta
 
-Depois disso assumi a **gerência de TI de um grupo com mais de 40 unidades e 1.000 colaboradores**, respondendo por sistemas corporativos, sustentação, migração de legado para nuvem e pela conversa direta com as áreas de negócio e o C-level.
+![Método em cinco etapas: diagnosticar, priorizar, integrar, entregar e medir.](assets/perfil/metodo.svg)
 
-**Desde 2020 lidero equipes de desenvolvimento de aplicações web e mobile** em `Python`, `TypeScript`, `Node.js` e `PHP`, com `PostgreSQL`, `MySQL` e `SQL Server`. Hoje conduzo tecnicamente o desenvolvimento de um novo sistema corporativo em projeto de consultoria e sou cofundador da **Preveja.me**, um ERP com IA e comando de voz para pequenas e médias empresas.
+1. **Entender onde a operação perde tempo ou informação.** Converso com quem executa o processo e com quem toma decisões. Defino o problema e a medida de sucesso antes de escolher a solução.
+2. **Dar direção e autonomia ao time.** Divido a estratégia em entregas verificáveis, combino critérios de qualidade e explico por que cada prioridade importa. Quero que a equipe entenda o impacto do que constrói e tenha espaço para propor um caminho melhor.
+3. **Integrar sistemas, dados e pessoas.** Organizo a transição do legado, preservo a operação e deixo explícito quem responde pelo processo, pela informação e pela adoção.
+4. **Aplicar IA onde ela pode melhorar o trabalho.** Começo por um uso delimitado, com critérios de avaliação, revisão de resultados e proteção dos dados. Automações críticas precisam respeitar as permissões e as regras da empresa.
+5. **Medir depois da entrega.** No **backoffice**, olho para retrabalho, tempo de fechamento e confiabilidade dos dados. No **comercial**, olho para tempo de resposta, visibilidade do estoque e conversão. São exemplos de indicadores que escolho com a área, não resultados atribuídos a todos os projetos.
 
-Em paralelo, sou **mestrando em Administração na UNIFACS**, com pesquisa em blockchain, IA generativa e transformação digital aplicadas a pequenas e médias empresas — [detalhes abaixo](#pesquisa).
+## Portfólio público
 
----
+Grande parte do código de produtos e clientes é proprietária. Os projetos abaixo são públicos e mostram como documento, ensino e aplico essas práticas.
 
-## Stack
+| Comece por aqui | O que você pode conferir |
+| :--- | :--- |
+| **[Guia Alethe para Windows](https://github.com/FabioCerqueiraGit/guia-alethe-windows)** | Como orquestro agentes de IA por função, uso modelos conforme a complexidade, isolo alterações em Git worktrees e verifico entregas antes de publicar. Inclui laboratório fictício, diagramas e exemplos visuais. |
+| **[Soluções .NET e SQL](https://github.com/FabioCerqueiraGit/Solucoes_DotNet_SQL)** | Biblioteca de diagnóstico e sustentação de sistemas corporativos, com soluções para .NET, SQL Server e integrações, explicando riscos e quando não aplicar cada abordagem. |
+| **[Engenharia de Dados](https://github.com/FabioCerqueiraGit/01_EngenhariaDados)** · **[Power BI](https://github.com/FabioCerqueiraGit/AnaliseDadosPowerBI)** | Pipelines de dados em nuvem e análises que conectam engenharia à tomada de decisão. |
+| **[Ciência de Dados](https://github.com/FabioCerqueiraGit/02_CienciaDados)** | Estudos aplicados de machine learning, incluindo detecção de fraude e séries financeiras. |
 
-**Desenvolvimento**
+**Quer ver o fluxo de IA em ação?** [Veja o painel ilustrativo com dados fictícios](https://github.com/FabioCerqueiraGit/guia-alethe-windows/blob/main/docs/imagens/painel-rodada-descaracterizado.svg).
 
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+<details>
+<summary><strong>Base técnica</strong></summary>
 
-**Bancos de dados**
+Sistemas corporativos, APIs e integrações · C#/.NET, TypeScript/Node.js, Python e PHP · SQL Server, PostgreSQL e MySQL · Power BI e Airflow · Azure, AWS e Google Cloud · GitHub, CI/CD, Docker e Jira.
 
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+</details>
 
-**Engenharia, versionamento e CI/CD**
+## Formação, pesquisa e docência
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/TFS%20%2F%20Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+| Formação | Instituição |
+| :--- | :--- |
+| **Mestrado em Administração** · em andamento | UNIFACS |
+| **MBA em Gestão Estratégica de Negócios** | Escola Conquer |
+| **Pós-graduações em Gestão da Tecnologia da Informação e Gestão de Projetos Ágeis** | UNINTER |
+| **Graduação em Análise e Desenvolvimento de Sistemas** | UNINTER |
 
-**Cloud e dados**
+Minha pesquisa se concentra em **governança de TI e de IA**: como as organizações transformam princípios de uso responsável em decisões, processos e acompanhamento no dia a dia. Na **UNIFACS**, também levo problemas reais para a sala de aula em disciplinas de engenharia de software, qualidade e experiência do usuário. Tenho as certificações Microsoft **Azure Fundamentals (AZ-900)** e **Azure Data Fundamentals (DP-900)**.
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+A Preveja.me foi reconhecida pelo **Programa Flow** e pelo **Sebrae**. Também participei como palestrante no **Web Summit Rio 2026** e no **Congresso Gestão & Negócios da UNIFACS**.
 
----
+[Currículo Lattes](https://lattes.cnpq.br/5820979416959596) · [ORCID](https://orcid.org/0009-0007-1002-4726)
 
-## Como eu trabalho
+## Vamos conversar?
 
-| | |
-|---|---|
-| **Arquitetura e análise** | Levantamento de requisitos com a área de negócio, modelagem de dados e desenho de solução antes da primeira linha de código. |
-| **Integrações** | APIs REST e web services entre sistemas que não foram feitos para conversar. É o problema que resolvo há mais tempo e com mais profundidade. |
-| **Legado e sustentação** | Manter o que está em produção funcionando enquanto se moderniza. Já fiz a travessia de Windows/VB6 para web/.NET sem parar a operação. |
-| **Liderança técnica** | Orientação técnica de analistas, definição de padrões, revisão de entregas e responsabilidade pela qualidade do que o time coloca em produção. |
-| **Negócio ↔ tecnologia** | Traduzir necessidade de negócio em especificação técnica — e resultado técnico em linguagem de gestor. |
+Se sua empresa quer modernizar sistemas sem parar a operação, aproximar TI das áreas de negócio ou usar IA com uma meta clara, vamos conversar sobre o problema que sua equipe precisa resolver.
 
----
-
-## Repositórios públicos
-
-A maior parte do que desenvolvo é **código proprietário de clientes e produtos**, portanto privado. Estes são os repositórios abertos:
-
-| Repositório | Conteúdo |
-|---|---|
-| **[Solucoes_DotNet_SQL](https://github.com/FabioCerqueiraGit/Solucoes_DotNet_SQL)** | **Biblioteca de soluções C#/.NET e SQL Server** — um canivete suíço operacional com 91 documentos e 27 scripts T-SQL, organizado em 11 áreas. Cobre diagnóstico de SQL Server em produção (bloqueio, deadlock, `tempdb`, transaction log, planos e índices), armadilhas de .NET (`HttpClient`, `async`/`await`, DI, serviços em segundo plano), ASP.NET das WebForms ao Core, integrações REST/SOAP/XML/arquivo, sistemas legados, segurança (SQL Injection, segredos, TLS, senhas), DevOps e arquitetura.<br><br>O que o diferencia de uma coleção de snippets: **cada solução declara compatibilidade de versão, impacto em produção e quando NÃO usar**. Navegação dupla — por **sintoma** ("o banco travou", "a API dá timeout") e por **tecnologia**. Documentação em pt-BR.<br><br>Inclui também os projetos de DBA que originaram o repositório: auditoria avançada em PostgreSQL com triggers, `pgcrypto` e Row-Level Security; tuning de MySQL com `EXPLAIN` e índices; monitoramento com Grafana + Prometheus; e rotinas de backup e disaster recovery. |
-| **[01_EngenhariaDados](https://github.com/FabioCerqueiraGit/01_EngenhariaDados)** | Pipelines de ETL em GCP + Airflow, AWS Glue, Azure Data Factory e Databricks. |
-| **[02_CienciaDados](https://github.com/FabioCerqueiraGit/02_CienciaDados)** | Estudos aplicados de machine learning — detecção de fraude e análise de séries financeiras com Hugging Face, LangChain e PyTorch. |
-| **[AnaliseDadosPowerBI](https://github.com/FabioCerqueiraGit/AnaliseDadosPowerBI)** | Portfólio de análise de dados com Power BI, DAX, SQL e Excel. |
-| **[ApacheAirFlow](https://github.com/FabioCerqueiraGit/ApacheAirFlow)** | Scripts e DAGs de orquestração. |
-
----
-
-## Pesquisa
-
-Sou **mestrando em Administração na UNIFACS**, sob orientação do **Prof. Dr. Paulo Caetano da Silva**, com linhas de pesquisa em **blockchain, inteligência artificial generativa, computação quântica e transformação digital aplicadas às organizações** — com recorte em **pequenas e médias empresas**.
-
-Integro três projetos de pesquisa ativos:
-
-| Projeto | Linha | Coordenação |
-|---|---|---|
-| **Computação Quântica e Blockchain para Frameworks de Segurança Digital e Governança Tecnológica** `2025–atual` | Segurança digital, criptografia e governança tecnológica | Prof. Dr. Paulo Caetano da Silva |
-| **Adoção de Blockchain em Pequenas e Médias Empresas: Benefícios, Barreiras e Capacidades Organizacionais** `2026–atual` | Revisão sistemática da literatura · adoção de tecnologia | Prof. Dr. Paulo Caetano da Silva |
-| **Inteligência Artificial Generativa como Fonte de Vantagem Competitiva em PMEs** `2026–atual` | Revisão sistemática da literatura · inovação e estratégia | Prof. Augusto Monteiro |
-
-Essa pesquisa não corre em paralelo ao que faço — ela é a base. A **Preveja.me** nasceu da mesma pergunta que investigo academicamente: *por que a maioria das pequenas e médias empresas não consegue adotar tecnologia de forma sustentável, e o que muda quando IA e automação entram nesse cenário?* Trabalhar com revisão sistemática da literatura também mudou como eu conduzo decisão técnica no dia a dia — buscar evidência antes de escolher, e documentar o porquê da escolha.
-
-A investigação teve repercussão na imprensa em [Bahia Econômica](https://bahiaeconomica.com.br/wp/2026/04/02/estudantes-baianos-unem-pesquisa-negocios-e-ia-para-combater-mortalidade-de-pequenas-empresas/) e no [Jornal O Candeeiro](https://www.jornalocandeeiro.com.br/noticia-51049-estudantesbaianosunempesquisanegocioseiaparacombatermortalidadedepequenasempresas).
-
-📄 [Currículo Lattes](http://lattes.cnpq.br/5820979416959596) · 🆔 [ORCID 0009-0007-1002-4726](https://orcid.org/0009-0007-1002-4726)
-
----
-
-## Formação acadêmica
-
-| Formação | Instituição | Situação |
-|---|---|---|
-| **Mestrado em Administração** (Administração Estratégica) | UNIFACS | Em andamento · conclusão dez/2027 |
-| **MBA em Gestão Estratégica de Negócios** | Escola Conquer | Concluída |
-| **Pós-graduação em Gestão da Tecnologia da Informação** | UNINTER | Em andamento · conclusão out/2026 |
-| **Pós-graduação em Gestão de Projetos Ágeis** | UNINTER | Em andamento · conclusão dez/2026 |
-| **Graduação em Análise e Desenvolvimento de Sistemas** | UNINTER | Concluída |
-
----
-
-## Formação complementar
-
-### Escola DNC — 855 horas de formação técnica
-
-Trilha completa em dados e liderança, concluída entre 2024 e 2025:
-
-| Formação | Carga horária |
-|---|---|
-| **Gestor de Dados** | 390h |
-| **Engenheiro de Dados** | 250h |
-| **Analista de Dados** | 180h |
-| **Gestão e Liderança** | 35h |
-| **Total** | **855h** |
-
-Conteúdo coberto: plataformas de Data Science, machine learning, IA aplicada, `CRISP-DM`, data cleaning e data wrangling com Python, estatística descritiva, inferencial e avançada com Python, Power BI avançado, Looker Studio, product analytics, Excel especialista e VBA, e versionamento de código com GitHub.
-
-### Certificações e formações Microsoft
-
-- **Azure Fundamentals** (`AZ-900`) e **Azure Data Fundamentals** (`DP-900`)
-- **Cloud, dados e IA:** Microsoft Fabric (lakehouse, data warehouse e Spark), arquitetura e modelos de nuvem e IA, solução de copiloto com RAG, Power BI
-- **Infraestrutura:** Windows Server, Hyper-V, Active Directory e SQL Server
-
-📁 [Portfólio completo de certificados](https://drive.google.com/drive/folders/12oFs-L50AHePZB5JE_k8S0d-CzQ4icAN?usp=sharing)
-
-### Desenvolvimento
-
-- **Desenvolvimento GeneXus v16** — Dealernet (40h)
-- Versionamento de código com GitHub · Python · SQL
-
----
-
-## Reconhecimentos
-
-🏆 **Melhor Solução em Inovação — 1º lugar no Demoday do 3º Ciclo do Programa Flow** · Hub Salvador / Cepedi / Wayra–Vivo Telefônica (2026), com a **Preveja.me**
-
-🏆 **Reconhecimento Sebrae — "1.000 Startups Mais Inovadoras do Brasil"**
-
-🎤 Palestrante no **Web Summit Rio 2026** (Startup Alpha) e no VII Congresso Gestão & Negócios da UNIFACS
-
----
-
-## Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabiocerqueira-cto/)
-[![Site](https://img.shields.io/badge/Site-1F4E79?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.fabiocerqueira.com.br)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fabiocerqueira.br@gmail.com)
-[![Lattes](https://img.shields.io/badge/Lattes-005580?style=for-the-badge&logo=academia&logoColor=white)](http://lattes.cnpq.br/5820979416959596)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-1002-4726)
+**[Fale comigo no LinkedIn](https://www.linkedin.com/in/fabiocerqueira-cto/)** · [E-mail](mailto:fabiocerqueira.br@gmail.com)
